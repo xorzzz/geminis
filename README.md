@@ -1,3 +1,4 @@
 # geminis
 easily hen mercy funny usage inform forget supply sorry memory chimney obscure
 b20f93d381cb0d36c463d8094abf0106dbea6e6e7d22d030d4816289c6920f09d45627f64d842ce269f98806820d9f90179ad67e0c95a310b77775171ecba0116
+power trophy wolf canoe must tissue birth dog property ten clutch breeze
